@@ -1,0 +1,95 @@
+{
+  "expo": {
+    "name": "Agon Preview",
+    "slug": "agon-preview",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0B1E"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.madsmaths.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "MADS MATHS needs camera access so you can photograph a mathematics question and solve it.",
+        "NSMicrophoneUsageDescription": "Allow microphone access so you can ask mathematics questions using your voice.",
+        "NSSpeechRecognitionUsageDescription": "Allow speech recognition so MADS MATHS can convert your voice questions into math problems.",
+        "NSPhotoLibraryUsageDescription": "MADS MATHS needs photo library access so you can share images in chat and select photos for the math solver."
+      }
+    },
+    "android": {
+      "package": "com.madsmaths.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0B1E",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": true,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "root": "./app"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "MADS MATHS needs camera access so you can photograph a mathematics question and solve it."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow microphone access so you can ask mathematics questions using your voice."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "MADS MATHS needs photo library access so you can share images in chat and select photos for the math solver."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "speechRecognitionPermission": "Allow speech recognition so MADS MATHS can convert your voice questions into math problems.",
+          "microphonePermission": "Allow microphone access so you can ask mathematics questions using your voice."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "552f0665-e30d-4f11-9ea9-97bc22a22809"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/552f0665-e30d-4f11-9ea9-97bc22a22809"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "owner": "arcadalabs",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
